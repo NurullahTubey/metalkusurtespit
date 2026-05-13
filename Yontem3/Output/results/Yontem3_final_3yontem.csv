@@ -1,0 +1,4 @@
+Yöntem,Açıklama,Accuracy,Precision,Recall,F1-score,CV
+Yöntem 2,DL FE (DenseNet121) + Logistic Regression,0.9989,0.9989,0.9989,0.9989,5-Fold
+Yöntem 1,DL (DenseNet121),0.9944,0.9945,0.9944,0.9944,Hold-out
+Yöntem 3,Geleneksel FE + XGBoost,0.9011,0.9026,0.9011,0.9011,5-Fold
